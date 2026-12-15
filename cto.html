@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh" data-lang="zh" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>联席 CTO — ReadyPlayer 头号玩家 | Joint CTO</title>
+<meta name="description" content="联席 CTO：你这一边的技术。Agent 保证 100%，真人叠 10%–100%。全职 CTO 市价 $20,000/月 的 10%，$2,000/月，按月计费，随时停。">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/readyplayer-icon-512.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=20261122">
+<script src="assets/site.js?v=20261122"></script>
+<script src="assets/beagle.js"></script>
+</head>
+<body>
+<a href="#content" class="skip-link visually-hidden"><span class="zh">跳到正文</span><span class="en">Skip to content</span></a>
+
+<nav aria-label="Primary" style="position:sticky;top:0;z-index:50;background:var(--nav-bg);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)">
+  <div class="navbar-inner" style="max-width:1080px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:24px">
+    <a href="index.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--txt)">
+      <img src="assets/readyplayer-mark-96.png" width="26" height="26" alt="" style="border-radius:50%;display:block">
+      <span style="font-family:'JetBrains Mono',monospace;font-weight:800;font-size:15px;letter-spacing:.5px">READYPLAYER<span style="color:var(--dim);font-weight:400">.network</span></span>
+    </a>
+    <div class="navbar-links" style="flex:1;display:flex;gap:20px;justify-content:flex-end;align-items:center;font-size:14px">
+      <a href="projects.html" class="navlink"><span class="zh">项目</span><span class="en">Projects</span></a>
+      <a href="people.html" class="navlink"><span class="zh">人物</span><span class="en">People</span></a>
+      <a href="cases.html" class="navlink nav-sm-hide"><span class="zh">案例与知识库</span><span class="en">Cases &amp; KB</span></a>
+      <a href="index.html#pricing" class="navlink nav-sm-hide"><span class="zh">会员</span><span class="en">Membership</span></a>
+      <a href="index.html#contact" class="nav-cta"><span class="zh">问 Agent ▸</span><span class="en">Ask the Agent ▸</span></a>
+    </div>
+    <div class="navbar-controls" style="display:flex;align-items:center;gap:10px">
+      <div style="display:flex;border:1px solid var(--line3);border-radius:6px;overflow:hidden;font-family:'JetBrains Mono',monospace;font-size:12px">
+        <button class="langbtn zh-btn" type="button" onclick="rpSetLang('zh')">中</button>
+        <button class="langbtn en-btn" type="button" onclick="rpSetLang('en')">EN</button>
+      </div>
+      <button class="themebtn" type="button" onclick="rpToggleTheme()" aria-label="Toggle color theme"><span class="ic-dark">☀</span><span class="ic-light">☾</span></button>
+      <a href="https://app.readyplayer.network/" class="navlink nav-me" id="rp-signin"><span class="zh">登录</span><span class="en">Sign in</span></a>
+    </div>
+  </div>
+</nav>
+
+<main id="content">
+<header style="border-bottom:1px solid var(--line);background:radial-gradient(ellipse 900px 380px at 20% -10%, var(--glow), transparent)">
+  <div style="max-width:860px;margin:0 auto;padding:56px 24px 48px">
+    <p style="margin:0 0 18px;font-size:13.5px"><a href="index.html#pricing" style="color:var(--dim);text-decoration:none;font-family:'JetBrains Mono',monospace"><span class="zh">← 返回会员与服务</span><span class="en">← Back to pricing</span></a></p>
+    <p style="margin:0 0 10px;font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--acc);letter-spacing:2px">CTO · $2,000 /月 mo</p>
+    <h1 style="margin:0;font-size:38px;font-weight:900;line-height:1.2"><span class="zh">联席 CTO：你这一边的技术</span><span class="en">A joint CTO — on your side of the table</span></h1>
+    <p class="zh" style="margin:16px 0 0;color:var(--dim);max-width:660px;font-size:16px;text-wrap:pretty">全职 CTO 市价至少 $20,000/月，10% 的投入就是 $2,000/月。一个价，按时间计费，随时可停。</p>
+    <p class="en" style="margin:16px 0 0;color:var(--dim);max-width:660px;font-size:16px;text-wrap:pretty">10% of a $20,000/mo full-time CTO. One rate, billed by time, stop any month.</p>
+  </div>
+</header>
+
+<article style="border-bottom:1px solid var(--line)">
+  <div style="max-width:860px;margin:0 auto;padding:48px 24px 72px;font-size:16px;line-height:1.85;color:var(--body)">
+    <div class="zh" style="display:flex;flex-direction:column;gap:20px">
+      <p style="margin:0">CTO 这一档卖的是大多数早期公司缺的那个职能：<b style="color:var(--txt)">自己这边的技术</b>。有实力的甲方从来不让乙方先报价——预算自己先做，需求分析和估算是内部的事，跟乙方谈的是“这个数能做到哪一步”。没有这个职能的公司只能把方案和报价一起外包，收回来几份互相不可比的报价，凭感觉选，选中的往往是报得最低、也估得最错的那家。<b style="color:var(--txt)">没有自己这边的技术，验收就是走过场。</b></p>
+      <p style="margin:0">联席 CTO 就是这个职能。<b style="color:var(--txt)">Agent 保证 100%</b>——常驻、不下班、记得住你全部的技术上下文；<b style="color:var(--txt)">真人叠 10%–100%</b>——需求怎么写、该花多少钱、找谁做（外包还是招人）、合同里技术条款怎么定、做完了怎么验。<b style="color:var(--txt)">CTO 不替你写代码</b>：CTO 的价值在决定怎么做，不在动手做。加起来是 <b style="color:var(--txt)">110%–200%</b> 的 CTO 投入。预算到位，可以派一个 CTO 专门负责你的专项。</p>
+      <p style="margin:0"><b style="color:var(--txt)">内部 IT 也在这一档里。</b>每个团队都要面对一长串选型：用 Mac 还是 Windows，服务器怎么选，网络和 VPN 怎么搭，哪些 AI 工具和模型值得用、数据放在哪。多数团队是谁先碰上谁拍板，最后攒出一套没人说得清的系统。联席 CTO 帮你把内部的 IT 和信息系统架构搭起来，让团队用 IT 这件事变得科学、专业、说得清。</p>
+      <p style="margin:0"><b style="color:var(--txt)">这个价怎么来的。</b>一个有经验的全职 CTO，湾区市价至少 <b style="color:var(--txt)">$20,000/月</b>，还不算股权。按这个价，10% 的投入就是 <b style="color:var(--txt)">$2,000/月</b>。<b style="color:var(--txt)">只有这一个价</b>——没有入门价，没有折扣，也没有到期涨价这回事。要更多投入，按同一个单价往上加。你每个月都能停。</p>
+      <p style="margin:0"><b style="color:var(--txt)">怎么开始。</b>先在 Beagle 里免费问一个问题。要继续，CTO 档从 10% 起，$2,000/月。随时停——第一个月的活往往就是把预算和该做什么定下来。我们不投标、不做总包、不免费出方案。</p>
+      <p style="margin:0"><b style="color:var(--txt)">不一定非要 CTO。</b>同样的 10% 算法，还有另外四个岗位：<b style="color:var(--txt)">Scientist</b>（$2,000/月，代表公司出席会议与活动、见技术供应商、做指定方向的调研）、<b style="color:var(--txt)">Engineer</b>（$1,000/月，vibe coding 与 FDE）、<b style="color:var(--txt)">Author</b>（$1,000/月，文章、视频、音频）、<b style="color:var(--txt)">Editor</b>（$1,000/月，把已有的改到能发）。要定方向就选 CTO；要有人动手，选下面那几个。</p>
+      <p style="margin:0;padding:18px 22px;background:var(--panel);border:1px solid var(--line2);border-radius:12px;color:var(--dim);font-size:14.5px;line-height:1.75">按投入时间计费，不按结果。按结果，我们得把你所有的不确定性定价进去，只会更贵；而需求一变——它一定会变——按结果的合同就开始吵谁该承担。按时间，你每个月都能停，压力在我们这边：每个月都得值这个钱。</p>
+    </div>
+
+    <div class="en" style="display:flex;flex-direction:column;gap:20px">
+      <p style="margin:0">The CTO tier sells the one function most early companies are missing: <b style="color:var(--txt)">an engineer on your side.</b> Serious buyers never ask vendors to quote first — they set the budget, do the requirements and the estimate in-house, and ask vendors “what does this number buy.” Without that function you outsource the plan and the price together, get back bids that cannot be compared, and pick on feel — usually the lowest bid, which is the worst estimate. <b style="color:var(--txt)">Without your own engineer, acceptance is theater.</b></p>
+      <p style="margin:0">A joint CTO is that function. <b style="color:var(--txt)">The agent holds 100%</b> — always on, never off the clock, never losing your context. <b style="color:var(--txt)">The person adds 10%–100%</b> — what to build, what it should cost, who should build it (a vendor or a hire), what the technical clauses in the contract must say, and how to accept the result. <b style="color:var(--txt)">The CTO does not write your code:</b> a CTO earns their keep deciding how the work gets done, not doing it. Together that is <b style="color:var(--txt)">110%–200%</b> of a CTO. Fund it properly and one is assigned to your project outright.</p>
+      <p style="margin:0"><b style="color:var(--txt)">Your internal IT is part of it.</b> Every team faces a long list of choices: Mac or Windows, which servers, how the network and VPN are set up, which AI tools and models are worth using, and where the data lives. Most teams let whoever hits the problem first decide, and end up with a system nobody can explain. A joint CTO sets up your internal IT and information-system architecture, so the way your team uses technology is deliberate, professional, and explainable.</p>
+      <p style="margin:0"><b style="color:var(--txt)">Where the price comes from.</b> An experienced full-time CTO costs at least <b style="color:var(--txt)">$20,000 a month</b> in the Bay Area, before equity. Ten percent of one is <b style="color:var(--txt)">$2,000 a month</b>. <b style="color:var(--txt)">That is the only rate</b> — no onboarding price, no discount, and nothing that goes up on you when a term runs out. More than 10% is more of the same unit price. You can stop any month.</p>
+      <p style="margin:0"><b style="color:var(--txt)">How to start.</b> Ask one question in Beagle, free. To go on, the CTO tier starts at 10% — $2,000 a month. Stop any month, and month one is usually spent settling the budget and what to build. We do not bid, do not take turnkey builds, and do not write proposals for free.</p>
+      <p style="margin:0"><b style="color:var(--txt)">It does not have to be a CTO.</b> The same 10% arithmetic covers four other roles: <b style="color:var(--txt)">Scientist</b> ($2,000/mo — represents you at meetings and events, meets technical vendors, researches a question you set), <b style="color:var(--txt)">Engineer</b> ($1,000/mo — vibe coding and forward-deployed work), <b style="color:var(--txt)">Author</b> ($1,000/mo — writing, video, audio) and <b style="color:var(--txt)">Editor</b> ($1,000/mo — what you already have, brought up to publishable). Take the CTO to decide what gets built; take one of the others to have it done.</p>
+      <p style="margin:0;padding:18px 22px;background:var(--panel);border:1px solid var(--line2);border-radius:12px;color:var(--dim);font-size:14.5px;line-height:1.75">Billed by time, not by result. Priced by result we would have to charge for all of your uncertainty, so it costs more — and the first time the requirements change (they will), a fixed-price contract turns into an argument about who pays. By time, you can stop any month, and the pressure is on us to be worth it every month.</p>
+    </div>
+
+    <div style="margin-top:40px;background:var(--panel);border:1px solid var(--acc);border-radius:14px;padding:26px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;box-shadow:0 0 0 1px var(--acc-ring), 0 16px 40px var(--shadow)">
+      <div style="max-width:520px">
+        <p style="margin:0 0 6px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--acc);letter-spacing:1.5px">NEXT STEP</p>
+        <h2 style="margin:0 0 6px;font-size:20px;font-weight:800;color:var(--txt)"><span class="zh">先在 Beagle 里问第一个问题</span><span class="en">Start with one question in Beagle</span></h2>
+        <p class="zh" style="margin:0;color:var(--dim);font-size:14.5px">请先说明你的预算和要解决的问题；对话在 app.readyplayer.network 里直接进行，只回复你一个人。</p>
+        <p class="en" style="margin:0;color:var(--dim);font-size:14.5px">Tell us your budget and the problem first. Chat opens on app.readyplayer.network and replies to you alone.</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+        <a href="https://app.readyplayer.network/?chat=manager" class="btn-acc" style="padding:11px 22px;font-size:14.5px"><span class="zh">跟会员经理聊 ▸</span><span class="en">Chat with the Agent ▸</span></a>
+        <a href="index.html#contact" class="btn-ghost-green" style="padding:10px 18px;font-size:14px"><span class="zh">查看联系方式 →</span><span class="en">Contact guide →</span></a>
+      </div>
+    </div>
+  </div>
+</article>
+</main>
+
+<footer style="padding:48px 24px;color:var(--dim);font-size:13.5px">
+  <div style="max-width:1080px;margin:0 auto;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center">
+    <div style="display:flex;align-items:center;gap:10px">
+      <svg width="20" height="20" viewBox="0 0 64 64" aria-hidden="true">
+        <line x1="14" y1="14" x2="14" y2="50" stroke="var(--acc-line)" stroke-width="4"></line>
+        <line x1="14" y1="14" x2="50" y2="32" stroke="var(--acc-line)" stroke-width="4"></line>
+        <line x1="14" y1="50" x2="50" y2="32" stroke="var(--acc-line)" stroke-width="4"></line>
+        <circle cx="14" cy="14" r="8" fill="var(--acc)"></circle>
+        <circle cx="14" cy="50" r="8" fill="var(--acc)"></circle>
+        <circle cx="50" cy="32" r="8" fill="var(--acc2)"></circle>
+      </svg>
+      <span style="font-family:'JetBrains Mono',monospace">readyplayer.network · Wei Li (0xli) · <a href="mailto:wli@readyplayer.network">wli@readyplayer.network</a></span>
+    </div>
+    <span><a href="/privacy"><span class="zh">隐私政策</span><span class="en">Privacy</span></a> · <a href="/terms"><span class="zh">服务条款</span><span class="en">Terms</span></a></span>
+  </div>
+</footer>
+
+</body>
+</html>
